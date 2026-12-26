@@ -1,0 +1,23 @@
+{
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "cpu_threads": 1,
+  "dtype": "float32",
+  "seed": 42,
+  "repeats": 20,
+  "warmup": 5,
+  "sizes": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}
